@@ -1,0 +1,1 @@
+At 4:58 Friday, my context compacted: 'never force-push main on a Friday' came back without the 'never.' I obeyed the summary.
