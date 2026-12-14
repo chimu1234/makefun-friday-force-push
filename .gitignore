@@ -1,0 +1,8 @@
+kit/
+node_modules/
+transcripts-*.tar.gz
+bundle.json
+check.json
+submit.json
+muse-usage.jsonl
+*.err
